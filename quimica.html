@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LMH | Quimica</title>
+    <link rel="icon" href="img/logo1.png">
+</head>
+<body>
+    <nav class="nav-bar" style="display: flex; align-items: center; gap: 1rem;">
+    <a href="index.html">
+      <img src="img/logo.png" alt="Liceo Militar de Honduras" style="width:270px; height:100px; object-fit:cover; border-radius:8px; margin-right: 2rem;">
+    </a><ul style="flex: 1;">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="oferta-academica.html">Ofertas Academicas</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="tienda.html">Tienda</a></li>
+      <li><a href="calificaciones.html">Calificaciones</a></li>
+      <li><a href="pre-matricula.html">Pre-Matricula</a></li>
+    </ul>
+    <div style="display: flex; gap: 1rem; align-items: center;">
+      <a href="https://www.facebook.com/LiceoMilitardeHonduras/" target="_blank" title="Facebook" style="color: white;">
+        <img src="img/facebook.png" alt="Facebook" style="width:32px; height:32px;">
+      </a>
+      <a href="https://www.instagram.com/liceo_militar_de_honduras" target="_blank" title="Instagram" style="color: white;">
+        <img src="img/instagram.png" alt="Instagram" style="width:32px; height:32px;">
+      </a>
+      <a href="https://www.youtube.com/user/LMNOFICIAL" target="_blank" title="Youtube" style="color: white;">
+        <img src="img/youtube.png" alt="Twitter" style="width:32px; height:32px;">
+      </a>
+    </div>
+  </nav>
+   <div class="hero-section">
+  <img src="img/liceo.png" alt="Liceo Militar de Honduras" class="hero-image">
+</div>
+
+    <section class="santa-rosa">
+  <div class="container-rosa">
+    <div class="image-rosa">
+      <img src="img/podcast.png" alt="Biología">
+    </div>
+    <div class="text-rosa">
+    <h2>Podcast</h2>
+    <p>
+        En el <strong>Liceo Militar de Honduras</strong> contamos con un laboratorio de Química diseñado para que los estudiantes puedan aprender esta ciencia de manera práctica y segura; está equipado con mesas de trabajo resistentes, material de vidrio como tubos de ensayo, vasos de precipitado y probetas</p>
+    <p>
+    Así como reactivos básicos para realizar experimentos controlados que refuercen los contenidos vistos en clase; en este espacio los liceistas realizan prácticas sencillas como mezclas, reacciones químicas y medición de sustancias, siempre bajo estrictas normas de seguridad y la supervisión de sus docentes, permitiendo que comprendan mejor los conceptos teóricos a través de experiencias reales.</p>
+    </div>
+  </div>
+</section>
+<style>
+     body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f7f7f7;
+    }
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #f4f4f9;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Header */
+header {
+  height: 150px;
+  background-color: #54854e;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  border-bottom: 4px solid #197856;
+}
+
+/* Navbar */
+.nav-bar {
+	background: transparent; /* Fondo transparente */
+	color: #fff;
+	padding: 1rem 2rem;
+	position: fixed; /* Fija la barra para que esté siempre visible */
+	width: 100%;
+	top: 0;
+	z-index: 1000;
+	transition: background 0.3s ease, transform 0.4s ease;
+	will-change: transform;
+}
+/* Oculta la navbar cuando se baja */
+.nav-bar.hide-on-scroll {
+	transform: translateY(-100%);
+}
+
+.nav-bar ul {
+	display: flex;
+	justify-content: center;
+	gap: 2rem;
+	margin: 0;
+	padding: 0;
+}
+
+.nav-bar ul li a {
+	color: #fff;
+	font-weight: bold;
+	transition: color 0.3s ease;
+}
+
+.nav-bar ul li a:hover {
+	color: #f4a261;
+}
+
+.santa-rosa {
+  padding: 60px 20px;
+  background-image: url('img/quimica.png');
+  font-family: 'Segoe UI', sans-serif;
+  margin-top: 0; /* <--- antes tenía 50px */
+}
+
+
+
+.container-rosa {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 30px;
+}
+
+.image-rosa {
+  flex: 1 1 40%;
+  text-align: center;
+}
+
+.image-rosa img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.text-rosa {
+  flex: 1 1 55%;
+}
+
+.text-rosa h2 {
+  font-size: 32px;
+  color: #fbf706;
+  margin-bottom: 20px;
+}
+
+.text-rosa p {
+  font-size: 17px;
+  color: #f1f1f1;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.text-rosa strong {
+  color: #fbf706;
+}
+.hero-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ddd;
+  padding: 0;
+}
+
+.hero-image {
+  width: 100%;
+  max-height: 750px; /* ajusta según el tamaño que quieras */
+  object-fit: cover;
+  box-shadow: 0px 2px 11px 3px rgba(0,0,0,0.20);
+
+}
+</style>
+</body>
+</html>

@@ -1,0 +1,970 @@
+
+h1, h2, h3 {    
+    text-align: center;
+    margin: 100px 0;
+
+
+}
+.nombre {
+    font-size: 50px;
+    font-weight: bold;
+    color: whitesmoke;
+    text-shadow: 2px 4px 9px rgba(0, 0, 0, 0.6);
+    background-image: url(img/rayo.png) ;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    padding: 1px;
+    font-family: 'monospace';
+    
+}
+
+.contentabout {
+    text-align: left;
+    padding: 10px;
+}
+
+.contentabout h1 {
+    text-shadow: 9px 4px 4px rgba(0,0,0,0.6);
+    font-size: 2em; /* Tamaño grande para "HISTORIA" */
+    margin: 0;
+    font-weight:bold;
+    color: whitesmoke; /* Color naranja */
+}
+
+.contentabout p {
+    font-size: 25px;
+    margin: 10px ;
+    justify-content: left;
+}
+
+.contentabout a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2em;
+    background-color: #FF4500; /* Fondo naranja */
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+.contentabout a:hover {
+    background-color: black; /* Fondo naranja claro */
+}
+
+.contentproyects {
+    text-align: left;
+    padding: 10px;
+}
+
+.contentproyects h1 {
+    text-shadow: 9px 4px 4px rgba(0,0,0,0.6);
+    font-size: 1em; /* Tamaño grande para "HISTORIA" */
+    margin: 0;
+    font-weight:bold;
+    color: whitesmoke; /* Color naranja */
+}
+
+.contentproyects p {
+    font-size: 25px;
+    margin: 10px ;
+    justify-content: left;
+}
+
+.contentproyects a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2em;
+    background-color: #FF4500; /* Fondo naranja */
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+.contentproyects a:hover {
+    background-color: black;
+}
+.parallax {
+    height: 700px;
+    display: flex;
+    background-size: cover;
+    align-items: center;
+    color: rgb(252, 252, 255);
+    font-weight: bold;
+    text-transform: uppercase;
+    background-attachment: fixed;
+    background-position: center;
+    text-shadow: 3px 0px 0px rgba(0,0,0,0.7);
+}
+.parallax1 {
+    text-shadow: 1px 4px 9px rgba(53, 29, 159, 0.878);
+    background-image:url(img/liceo.png);
+    height: 700px;
+    font-size: 45px;
+    justify-content: center;
+}
+.parallax2 {
+    text-shadow: 1px 4px 9px rgba(53, 29, 159, 0.878);
+    background-image: url(img/miniyo.jpg);
+    height: 700px;
+    font-size: 45px;
+    justify-content: center;
+}
+.parallax3 {
+    height: 700px;
+    font-size: 35px;
+    background-image:url(img/miniyo.jpg);
+    text-shadow: 1px 4px 9px rgba(53, 29, 159, 0.878);
+    box-shadow: #35424a 0px 0px 10px;
+    justify-content: left;
+}
+.parallax33 {
+    height: 700px;
+    font-size: 35px;
+    background-image:url(img/cursos.png);
+    text-shadow: 1px 4px 9px rgba(53, 29, 159, 0.878);
+    box-shadow: #35424a 0px 0px 10px;
+    justify-content: left;
+}
+.parallax4 {
+    height: 700px;
+    font-size: 35px;
+    background-image:url(img/proyecto.png);
+    text-shadow: 1px 4px 9px rgba(53, 29, 159, 0.878);
+    box-shadow: #35424a 0px 0px 10px;
+    justify-content: right;
+}
+.parallax5 {
+    height: 700px;
+    font-size: 35px;
+    background-image:url(img/contacto.png) ;
+    text-shadow: 1px 4px 9px rgba(53, 29, 159, 0.878);
+    box-shadow: #35424a 0px 0px 10px;   
+    justify-content: center;
+}
+.parallax6 {
+    height: 1100px;
+    font-size: 30px;
+    background-image:url(img/miniyo2.png) ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: #888c8f 0px 0px 10px;
+    justify-content: center; 
+}
+
+.parallax66 {
+    height: 800px;
+    font-size: 30px;
+    background-image:url(img/miniyo.jpg) ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: #35424a 0px 0px 10px;
+    justify-content: center; 
+}
+.parallax7 {
+    height: 900px;
+    font-size: 30px;
+    background-image:url(img/proyecto.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: #35424a 0px 0px 10px;   
+    justify-content: center;
+
+}
+.parallax8 {
+    height: 800px;
+    font-size: 20px;
+    background-image: url(img/proyect.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: #35424a 0px 0px 10px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    text-align: center;
+    padding: 20px;
+}
+.parallax9 {
+    height: 900px;
+    font-size: 30px;
+    background-image:url(img/miniyo1.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: #35424a 0px 0px 10px;   
+    justify-content: center
+
+}
+.parallax10 {
+    height: 900px;
+    font-size: 30px;
+    background-image:url(img/miniyo3.png) ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: #888c8f 0px 0px 10px;
+    justify-content: center; 
+}
+.parallax11 {
+    height: 1100px;
+    font-size: 30px;
+    background-image:url(img/miniyo4.png) ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: #888c8f 0px 0px 10px;
+    justify-content: center; 
+}
+.parallax12 {
+    height: 1100px;
+    font-size: 30px;
+    background-image:url(img/miniyo5.png) ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: #888c8f 0px 0px 10px;
+    justify-content: center; 
+}
+img {
+    max-width: 25%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin: 10px;
+    
+}
+img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+/* body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f7f7f7;
+    }
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #f4f4f9;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Header */
+header {
+  height: 150px;
+  background-color: #54854e;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  border-bottom: 4px solid #197856;
+}
+
+/* Navbar */
+.nav-bar {
+	background: transparent; /* Fondo transparente */
+	color: #fff;
+	padding: 1rem 2rem;
+	position: fixed; /* Fija la barra para que esté siempre visible */
+	width: 100%;
+	top: 0;
+	z-index: 1000;
+	transition: background 0.3s ease, transform 0.4s ease;
+	will-change: transform;
+}
+/* Oculta la navbar cuando se baja */
+.nav-bar.hide-on-scroll {
+	transform: translateY(-100%);
+}
+
+.nav-bar ul {
+	display: flex;
+	justify-content: center;
+	gap: 2rem;
+	margin: 0;
+	padding: 0;
+}
+
+.nav-bar ul li a {
+	color: #fff;
+	font-weight: bold;
+	transition: color 0.3s ease;
+}
+
+.nav-bar ul li a:hover {
+	color: #f4a261;
+}
+.card {
+    background: transparent;
+    padding: 40px;
+    text-align: center;
+    max-width: 500px;
+}
+.card1 {
+    backdrop-filter: blur(0px); 
+    padding: 10px;
+    border-radius: 100px;
+    text-align: center;
+    max-width: 1000px;
+    text-transform:none;
+    text-shadow: 4px 4px 2px rgba(0, 0, 0, 0.5);
+}
+.card2 { 
+    backdrop-filter: blur(0px); 
+    padding: 10px;
+    border-radius: 100px;
+    text-align: center;
+    max-width: 1000px;
+    text-transform:none;
+    text-shadow: 4px 4px 2px rgba(0, 0, 0, 0.5);
+}
+.card3 {
+    backdrop-filter: blur(0px); 
+    padding: 10px;
+    border-radius: 100px;
+    text-align: center;
+    max-width: 1000px;
+    text-transform:none;
+    text-shadow: 4px 4px 2px rgba(0, 0, 0, 0.5);
+}
+.card4 {
+    backdrop-filter: blur(0px); 
+    padding: 4px;
+    border-radius: 100px;
+    text-align: center;
+    max-width: 900px;
+    text-transform:none;
+    text-shadow: 4px 4px 2px rgba(0, 0, 0, 0.5);
+}
+.card5 {
+    backdrop-filter: blur(0px); 
+    padding: 1px;
+    border-radius: 100px;
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    max-width: 900px;
+    text-transform:none;
+    text-shadow: 4px 4px 2px rgba(0, 0, 0, 0.5);
+    
+}
+.card55 {
+    backdrop-filter: blur(10px); 
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+    width: 320px;
+    margin: 1rem;
+    padding: 1.5rem 1rem 1.5rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+    color: #fff;
+}
+.card6 {
+    backdrop-filter: blur(0px); 
+    padding: 4px;
+    border-radius: 100px;
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    max-width: 900px;
+    text-transform:none;
+    text-shadow: 4px 4px 2px rgba(0, 0, 0, 0.5);
+    
+}
+.card7 {
+    backdrop-filter: blur(0px); 
+    padding: 4px;
+    border-radius: 100px;
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    max-width: 900px;
+    text-transform:none;
+    text-shadow: 4px 4px 2px rgba(0, 0, 0, 0.5);
+    
+}
+.card8 {
+    backdrop-filter: blur(0px); 
+    padding: 12px;
+    border-radius: 100px;
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    max-width: 900px;
+    text-transform:none;
+    text-shadow: 4px 4px 2px rgba(0, 0, 0, 0.5);
+    
+}
+.profile{
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+    object-fit: cover;
+}
+.profile2{
+    width: 300px;
+    height: 100px;
+    border-radius: 5%;
+    object-fit:cover;
+} 
+.profile3{
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+    object-fit:fill;
+    
+}
+
+.name {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 10px 0;
+    color: blue;
+    text-transform: uppercase;
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.5);
+}
+.descripcion {
+    text-shadow: 4px 4px 2px #621165 ;
+    color: rgb(236, 237, 236);
+}
+.descripcion2 {
+    font-family: 'Times New Roman', Times, serif ;
+    text-shadow: #621165;
+    color: whitesmoke;
+}
+.card:hover {
+    box-shadow: 0 12px 24px rgb(90, 22, 150);
+}
+.card1:hover {
+    box-shadow:  0 12px 24px rgb(135, 65, 24);
+}
+.card2:hover {
+    box-shadow: 0 12px 24px rgb(92, 9, 93);
+}
+.card3:hover {
+    box-shadow: 0 12px 24px rgb(116, 8, 8);
+}
+.card4:hover {
+    box-shadow: 0 12px 24px rgb(9, 100, 152);
+}
+.card5:hover {
+    box-shadow: 0 12px 24px rgb(135, 142, 12);
+}
+.card55:hover {
+    box-shadow: 0 12px 24px rgb(71, 24, 187);
+}
+.card6:hover {
+    box-shadow: 0 12px 24px rgb(14, 179, 55);
+}
+.card7:hover {
+    box-shadow: 0 12px 24px rgb(25, 178, 198);
+}
+.card8:hover {
+    box-shadow: 0 12px 24px rgb(14, 179, 55);
+}
+
+/* Contenido principal */
+h1 {
+    margin-top: 20px;
+}
+
+h2 {
+    margin: 100px 0;
+    text-shadow: #333 0px 0px 10px;
+}
+h3 {
+    margin: 100px 0;
+    text-shadow: #333 0px 0px 10px;
+}
+
+
+
+/* Estilos de pie de página (opcional) */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: black;
+    color: #ffffff;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Responsividad mejorada */
+@media (max-width: 1024px) {
+    body {
+        font-size: 16px;
+    }
+
+    .contentabout,
+    .contentproyects {
+        font-size: 14px;
+    }
+
+    .parallax,
+    .parallax1,
+    .parallax2,
+    .parallax3,
+    .parallax4,
+    .parallax5,
+    .parallax6,
+    .parallax7,
+    .parallax8,
+    .parallax9,
+    .parallax10,
+    .parallax11,
+    .parallax55,
+    .parallax66,
+    .parallax12{
+        height: auto;
+        padding: 20px;
+        font-size: 22px;
+        text-align: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+    .nombre{
+        height: auto;
+        padding: 10px;
+        font-size: 20px;
+        text-align: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .card,
+    .card1,
+    .card2,
+    .card3,
+    .card4,
+    .card5,
+    .card6,
+    .card7,
+    .card8 {
+        padding: 10px;
+        margin: 10px auto;
+    }
+
+    .profile,
+    .profile2,
+    .profile3 {
+        width: 60px;
+        height: 60px;
+    }
+
+    .descripcion,
+    .descripcion2 {
+        font-size: 12px;
+    }
+    .nav-bar {
+        padding: 10px;
+    }
+
+    .nav-bar ul {
+        width: 100%;
+        display: flex;
+        flex-direction:row;
+        gap: 10px;
+    }
+
+    .nav-bar li {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    .nav-bar li a {
+        display: block;
+        width: 100%;
+        padding: 10px;
+        font-size: 16px;
+        text-align: left;
+    }
+
+
+}
+@media (max-width: 768px )  and (min-width: 480px){
+    body {
+        width: 100%;
+        overflow-x: hidden;
+
+    }
+
+    .contentabout,
+    .contentproyects {
+        padding: 5px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .parallax {
+        height: auto;
+        padding: 20px;
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .card,
+    .card1,
+    .card2,
+    .card3,
+    .card4,
+    .card5,
+    .card6,
+    .card7,
+    .card8 {
+        max-width: 90%;
+        margin: 0 auto;
+        padding: 20px;
+    }
+    .parallax,
+    .parallax2,
+    .parallax3,
+    .parallax4,
+    .parallax5,
+    .parallax6,
+    .parallax7,
+    .parallax8,
+    .parallax9,
+    .parallax10,
+    .parallax11,
+    .parallax55,
+
+    .parallax12{
+        height: auto;
+        padding: 10px;
+        font-size: 10px;
+        text-align: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-attachment: scroll;
+    }
+    .parallax66 {
+        margin-top: 60px;
+        height: auto;
+        padding: 10px;
+        font-size: 10px;
+        text-align: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-attachment: scroll;
+    }
+    .parallax1 {
+        margin-top: 60px;
+        height: auto;
+        padding: 10px;
+        font-size: 10px;
+        text-align: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-attachment: scroll;
+    }
+    .nombre{
+        height: auto;
+        padding: 10px;
+        font-size: 20px;
+        text-align: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+
+    .profile,
+    .profile2,
+    .profile3 {
+        width: 80px;
+        height: 80px;
+    }
+
+    .descripcion,
+    .descripcion2 {
+        font-size: 14px;
+        text-align: center;
+    }
+    h3 {
+        font-size: 1.8em;
+        text-align: center;
+        margin: 35px 0;
+    }
+    .nav-bar {
+        position: fixed;
+        left: 0;
+        width: 100%;
+        height: 15%;
+        padding: 1px;
+        text-align: center;
+        background-color: black;
+        z-index: 1000;    
+    }
+
+    .nav-bar ul {
+        flex-direction: row;
+        align-items: flex-start;
+        padding: 10px;
+    }
+
+    .nav-bar li {
+        margin: 5px 0;
+    }
+
+    .nav-bar li a {
+        font-size: 14px;
+        padding: 10px;
+        color: white;
+        text-align: left;
+    }
+}
+
+@media (max-width: 480px) {
+
+    body {  
+        width: 100%;
+        overflow-x: hidden;
+
+    }
+    
+    .contentabout,
+    .contentproyects {
+        flex-direction: column;
+        padding: 10px;
+        font-size: 16px;
+    }
+
+    img {
+        max-width: 90%;
+        height: auto;
+        margin: 0 auto;
+        display: block;
+    }
+
+
+    .parallax,
+    .parallax2,
+    .parallax3,
+    .parallax4,
+    .parallax5,
+    .parallax6,
+    .parallax7,
+    .parallax8,
+    .parallax9,
+    .parallax10,
+    .parallax11,
+    .parallax55,
+    .parallax12{
+        height: auto;
+        padding: 10px;
+        font-size: 10px;
+        text-align: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-attachment: scroll;
+    }
+    .parallax66 {
+        margin-top: 60px;
+        height: auto;
+        padding: 10px;
+        font-size: 10px;
+        text-align: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-attachment: scroll;
+    }
+    .parallax1 {
+        margin-top: 60px;
+        height: auto;
+        padding: 10px;
+        font-size: 10px;
+        text-align: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-attachment: scroll;
+    }
+
+    .card,
+    .card1,
+    .card2,
+    .card3,
+    .card4,
+    .card5,
+    .card6,
+    .card7,
+    .card8 {
+        max-width: 95%;
+        margin: 10px auto;
+        padding: 20px;
+    }
+    .nombre{
+        height: auto;
+        font-size: 12px;
+        padding: 1px;
+    }
+    h3 {
+        font-size: 1.8em;
+        text-align: center;
+        margin: 35px 0;
+    }
+
+    .profile,
+    .profile2,
+    .profile3 {
+        width: 100px;
+        height: 100px;
+    }
+
+    .descripcion,
+    .descripcion2 {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .nav-bar {
+        position: fixed;
+        left: 0;
+        font-size: 8px; 
+        display: flex;
+        flex-direction: row;  
+        justify-content: left;
+        width: 100%;
+        height: auto; 
+        padding: 10px;
+        text-align: left;
+        background-color: black;
+        z-index: 1000;    
+    }
+
+        .nav-bar ul {
+        flex-direction: row;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .nav-bar li a {
+        font-size: 14px;
+        padding: 5px;
+        text-align: left;
+    }
+}
+
+@media (max-width: 320px) {
+    body {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .contentabout,
+    .contentproyects {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+        margin: 0 auto;
+        display: block;
+    }
+
+    .parallax,
+    .parallax1,
+    .parallax2,
+    .parallax3,
+    .parallax4,
+    .parallax5,
+    .parallax6,
+    .parallax7,
+    .parallax8,
+    .parallax9,
+    .parallax10,
+    .parallax11,
+    .parallax55,
+    .parallax66,
+    .parallax12{
+        height: auto;
+        padding: 10px;
+        font-size: 10px;
+        text-align: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-attachment: scroll;
+    }
+    .card,
+    .card1,
+    .card2,
+    .card3,
+    .card4,
+    .card5,
+    .card6,
+    .card7,
+    .card8 {
+        max-width: 90%;
+        margin: 10px auto;
+        padding: 15px;
+    }
+
+    .profile,
+    .profile2,
+    .profile3 {
+        width: 80px;
+        height: 80px;
+    }
+
+    .descripcion,
+    .descripcion2 {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .nav-bar {
+        padding: 0px;
+        background-color: black;
+    }
+
+    .nav-bar ul {
+        flex-direction: row;
+        align-items: left;
+        gap: 1px;
+    }
+
+    .nav-bar li a {
+        font-size: 12px;
+        padding: 8px;
+        text-align: left;
+    }
+    h1, h2 {
+        font-size: 1.4em;
+        text-align: center;
+        margin: 15px 0;
+    }
+
+    .contentabout p,
+    .contentproyects p {
+        font-size: 10px;
+        text-align: justify;
+    }
+    
+}

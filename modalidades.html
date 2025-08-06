@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Western International School</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="img/logo1.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300
+&display=swap" rel="stylesheet">
+        <style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background-color: #f0f2f5;
+    }
+
+    .section-cards {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        padding: 40px;
+    }
+
+    .card {
+        background-color: #ffffff;
+        border-radius: 10px;
+        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+        width: 280px;
+        overflow: hidden;
+        transition: transform 0.3s ease;
+        text-align: center;
+        padding-bottom: 20px;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+    .card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    .card h2 {
+        margin: 15px 10px 5px;
+        font-size: 1.3rem;
+        color: #333;
+    }
+
+    .card p {
+        margin: 0 15px;
+        font-size: 0.95rem;
+        color: #555;
+        line-height: 1.4;
+    }
+    </style>
+ </head>
+<body>
+    
+    <section class="section-cards">
+        <div class="card">
+            <img src="img/podcast2.png" alt="Robótica">
+            <h2>Robótica</h2>
+            <p>Es un sistema de aprendizaje interdisciplinario que usa a los robots como hilo conductor, gracias al cual se potencia el desarrollo de habilidades y competencias en el alumnado.</p>
+        </div>
+        <div class="card">
+            <img src="img/labrobotica.png" alt="Chino Mandarín">
+            <h2>Chino Mandarín</h2>
+            <p>Western International School incorpora en su programa.</p>
+        </div>
+        <div class="card">
+            <img src="img/podcast.png" alt="Observatorio Astronómico">
+            <h2>Observatorio Astronómico</h2>
+            <p>Los estudiantes tienen la oportunidad única de observar los fenómenos del universo en tiempo real.</p>
+        </div>
+        <div class="card">
+            <img src="alto_nivel_matematico.jpg" alt="Alto Nivel Matemático">
+            <h2>Alto Nivel Matemático</h2>
+            <p>Somos reconocidos por el alto nivel de nuestros alumnos en matemáticas.</p>
+        </div>
+    </section>
+</body>
+</html>

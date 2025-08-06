@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>LMH | Liceo Militar de Honduras</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="img/logo1.png">
+</head>
+<body>
+
+  <nav class="nav-bar" style="display: flex; align-items: center; gap: 1rem;">
+    <a href="index.html">
+      <img src="img/logo.png" alt="Liceo Militar de Honduras" style="width:270px; height:100px; object-fit:cover; border-radius:8px; margin-right: 2rem;">
+    </a><ul style="flex: 1;">
+      <li><a href="index.html">Inicio</a></li>
+      <!-- <li><a href="servicios.html">Servicios</a></li> -->
+      <li><a href="oferta-academica.html">Ofertas Academicas</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="tienda.html">Tienda</a></li>
+      <li><a href="calificaciones.html">Calificaciones</a></li>
+      <li><a href="pre-matricula.html">Pre-Matricula</a></li>
+    </ul>
+    <div style="display: flex; gap: 1rem; align-items: center;">
+      <a href="https://www.facebook.com/LiceoMilitardeHonduras/" target="_blank" title="Facebook" style="color: white;">
+        <img src="img/facebook.png" alt="Facebook" style="width:32px; height:32px;">
+      </a>
+      <a href="https://www.instagram.com/liceo_militar_de_honduras" target="_blank" title="Instagram" style="color: white;">
+        <img src="img/instagram.png" alt="Instagram" style="width:32px; height:32px;">
+      </a>
+      <a href="https://www.youtube.com/user/LMNOFICIAL" target="_blank" title="Youtube" style="color: white;">
+        <img src="img/youtube.png" alt="Twitter" style="width:32px; height:32px;">
+      </a>
+    </div>
+  </nav>
+    <div class="carousel">
+    <div class="carousel-slide active">
+      <img src="img/escolta.png" alt="Imagen 1">
+    </div>
+    <div class="carousel-slide">
+      <img src="img/peloton.png" alt="Imagen 2">
+    </div>
+    <div class="carousel-slide">
+      <img src="img/sosa.png" alt="Imagen 3">
+    </div>
+    <button class="carousel-btn prev">&#10094;</button>
+    <button class="carousel-btn next">&#10095;</button>
+  </div>
+
+  <script>
+  let currentSlide = 0;
+  const slides = document.querySelectorAll('.carousel-slide');
+  const totalSlides = slides.length;
+  const nextBtn = document.querySelector('.carousel-btn.next');
+  const prevBtn = document.querySelector('.carousel-btn.prev');
+  let carouselInterval = setInterval(nextSlide, 5000);
+
+  function showSlide(index) {
+    slides.forEach((slide, i) => {
+      slide.classList.toggle('active', i === index);
+    });
+    currentSlide = index;
+  }
+
+  function nextSlide() {
+    let next = (currentSlide + 1) % totalSlides;
+    showSlide(next);
+  }
+
+  function prevSlide() {
+    let prev = (currentSlide - 1 + totalSlides) % totalSlides;
+    showSlide(prev);
+  }
+
+  nextBtn.addEventListener('click', () => {
+    nextSlide();
+    resetInterval();
+  });
+  prevBtn.addEventListener('click', () => {
+    prevSlide();
+    resetInterval();
+  });
+
+  function resetInterval() {
+    clearInterval(carouselInterval);
+    carouselInterval = setInterval(nextSlide, 5000);
+  }
+  </script>
+  <div class="container">
+    <div class="column reveal">
+      
+      <iframe src="https://www.youtube.com/embed/bXUQ8g7FRXE" allowfullscreen></iframe>
+    </div>
+
+    <div class="column reveal">
+      
+      <p>
+        Somos una institución educativa con orientación militar, impartimos educación bilingüe de alto rendimiento donde los estudiantes adquieren habilidades de lectura, escritura y comunicación oral del idioma inglés.
+      </p>
+      <p>
+        Los alumnos cuentan con los conocimientos científicos y tecnológicos para continuar sus estudios, así como también para solucionar problemas a corto y mediano plazo de tipo académico y de su entorno.</p>
+      <p>
+        Incentivamos a los estudiantes para adquirir una actitud positiva hacia el cambio y las innovaciones científicas y tecnológicas para mejorar sus condiciones de vida y las de su comunidad.
+      </p>
+    </div>
+
+    <div class="column reveal">
+      <img src="img/liceo.png" alt="Colegio Militar de Honduras">
+      <p>
+      Institución cívico-militar fundada por las Fuerzas Armadas de Honduras, dedicada a formar Subtenientes de reserva y profesionales de nivel medio, líderes comprometidos con los valores espirituales, morales y cívicos para el servicio con excelencia a la nación.<br>
+      
+      </p>
+      <a href="#" class="btn-leer">LEER MÁS</a>
+    </div>
+  </div>
+
+  
+
+  <script>
+    function revealOnScroll() {
+      const reveals = document.querySelectorAll(".reveal");
+      for (let i = 0; i < reveals.length; i++) {
+        let windowHeight = window.innerHeight;
+        let elementTop = reveals[i].getBoundingClientRect().top;
+        let elementVisible = 100;
+        if (elementTop < windowHeight - elementVisible) {
+          reveals[i].classList.add("active");
+        }
+      }
+    }
+    window.addEventListener("scroll", revealOnScroll);
+    // Ejecutar al cargar por si ya hay elementos visibles
+    revealOnScroll();
+  </script>
+   <div class="container1">
+        <section class="parallax parallax1">
+  <div class="contenido">
+  <p>
+    Somos una Institución Cívico-Militar Creada por las Fuerzas Armadas de Honduras cuya misión es formar Sub-Tenientes de reserva y Profesionales de nivel medio, líderes para nuestra nación mediante el desarrollo de valores espirituales, morales y cívicos a fin que se desempeñen con excelencia en cualquier campo.
+  </p>
+  <ul class="lista"> 
+    <li><img src="img/campus.png" alt="Campus Icon"> +1 Campus</li>
+    <li><img src="img/graduando.png" alt="Graduados Icon"> +2000 Graduados</li>
+    <li><img src="img/estudiantes.png" alt="Estudiantes Icon"> +400 Estudiantes</li>
+    <li><img src="img/docentes.png" alt="Docentes Icon"> +30 Docentes</li>
+    <li><img src="img/becados.png" alt="Becados Icon"> +10 Becados</li>
+    <li><img src="img/modalidades.png" alt="Modalidades Icon"> +2 Modalidades</li>
+  </ul>
+</div>
+</section>
+</div>
+
+
+<section class="info-section">
+  <div class="info-image">
+    <img src="img/jovanni.png" alt="Imagen institucional">
+  </div>
+ <div class="info-cards">
+  <div class="card">
+    <img src="img/labrobotica.png" alt="Card 1">
+    <h3>Laboratorio de Robotica</h3>
+    <p>Nuestro laboratorio está equipado con tecnología de alta generación que permite a los estudiantes desarrollar habilidades prácticas en robótica, programación y automatización</p>
+    <button class="card-btn"><a href="robotica.html">Ver más</a></button>
+  </div>
+  <div class="card">
+    <img src="img/rivas.png" alt="Card 2">
+    <h3>Laboratorio de Redes y Soporte Técnico</h3>
+    <p>Este laboratorio brinda a los estudiantes experiencia práctica en diagnóstico, mantenimiento y reparación de equipos informáticos y redes.</p>
+    <button a class="card-btn"><a href="redes.html">Ver más</a></button>
+  </div>
+  <div class="card">
+    <img src="img/morales.png" alt="Card 3">
+    <h3>Taller de Tecnológica</h3>
+    <p>Área dedicada a la formación práctica en electrónica, carpintería y manufactura, donde los estudiantes adquieren habilidades técnicas esenciales para el diseño, construcción y reparación de dispositivos y estructuras, fomentando el trabajo manual y la creatividad aplicada.</p>
+    <button class="card-btn"><a href="tecnologia.html">Ver más</a></button>
+  </div>
+</div>
+
+</section>
+<script>
+  let revealElements = [...document.querySelectorAll('.info-image, .card')];
+
+  function showElementsOnScroll() {
+    const windowHeight = window.innerHeight;
+
+    revealElements.forEach((el, i) => {
+      const elementTop = el.getBoundingClientRect().top;
+      const elementVisible = 150;
+
+      if (elementTop < windowHeight - elementVisible) {
+        el.classList.add('active');
+      } else {
+        el.classList.remove('active');
+      }
+    });
+  }
+
+  window.addEventListener('scroll', () => {
+    showElementsOnScroll();
+  });
+
+  window.addEventListener('load', () => {
+    showElementsOnScroll();
+  });
+</script>
+
+
+<section class="info-section2">
+  <div class="info-image">
+    <img src="img/burgos.png" alt="Imagen institucional">
+  </div>
+ <div class="info-cards2">
+  <div class="card2">
+    <img src="img/biologia.png" alt="Card 1">
+    <h3>Laboratorio de Biología</h3>
+    <p>Un espacio dedicado a estimular la creatividad y expresión artística de nuestros estudiantes, equipado con materiales y herramientas para desarrollar habilidades en dibujo, pintura, escultura y diseño gráfico, fomentando la innovación y sensibilidad cultural.</p>
+    <button class="card-btn"><a href="biologia.html">Ver más</a></button>
+  </div>
+  <div class="card2">
+    <img src="img/podcast2.png" alt="Card 2">
+    <h3>Podcast</h3>
+    <p>Espacio dinámico donde compartimos contenidos educativos, entrevistas y experiencias relevantes para la comunidad estudiantil, fomentando el aprendizaje, la reflexión y la conexión con temas actuales de interés académico y cultural.</p>
+    <button class="card-btn"><a href="podcast.html">Ver más</a></button>
+  </div>
+  <div class="card2">
+    <img src="img/jose.png" alt="Card 3">
+    <h3>Taller de Matemáticas</h3>
+    <p>Espacio equipado para la experimentación y análisis en matemáticas, donde los estudiantes aplican conceptos teóricos a través de prácticas experimentales y actividades didácticas que fortalecen su comprensión científica y habilidades analíticas.</p>
+    <button class="card-btn"><a href="matematicas.html">Ver más</a></button>
+  </div>
+</div>
+
+</section>
+<script>
+  const revealElements2 = [...document.querySelectorAll('.info-section2 .info-image, .info-section2 .card2')];
+
+  function showElementsOnScroll2() {
+    const windowHeight = window.innerHeight;
+
+    revealElements2.forEach(el => {
+      const elementTop = el.getBoundingClientRect().top;
+      const elementVisible = 150;
+
+      if (elementTop < windowHeight - elementVisible) {
+        el.classList.add('active');
+      } else {
+        el.classList.remove('active');
+      }
+    });
+  }
+
+  window.addEventListener('scroll', showElementsOnScroll2);
+  window.addEventListener('load', showElementsOnScroll2);
+</script>
+<section class="info-section4">
+  <!-- Imagen a la izquierda -->
+  <div class="info-image4">
+    <img src="img/joster.png" alt="Imagen institucional">
+  </div>
+
+  <!-- Cards a la derecha -->
+  <div class="info-cards4">
+    <div class="card4">
+      <img src="img/.png" alt="Card 1">
+      <h3>Laboratorio de Química</h3>
+      <p>Un entorno seguro y bien equipado para la realización de experimentos químicos, donde los estudiantes desarrollan competencias en el análisis, la síntesis y la comprensión de procesos químicos mediante prácticas guiadas.</p>
+      <button class="card4-btn"><a href="quimica.html">Ver más</a></button>
+    </div>
+    <div class="card4">
+      <img src="img/lenguas.png" alt="Card 2">
+      <h3>Laboratorio de Lenguas</h3>
+      <p>Un espacio moderno para el aprendizaje de idiomas, con recursos multimedia y actividades interactivas que fortalecen las habilidades de comunicación oral, escrita y auditiva en diferentes lenguas.</p>
+      <button class="card4-btn" a href="">Ver más</button>
+    </div>
+    <div class="card4">
+      <img src="img/fisica.png" alt="Card 3">
+      <h3>Laboratorio de Física</h3>
+      <p>Un ambiente diseñado para la exploración y experimentación en física, donde los estudiantes aplican los conceptos fundamentales a través de experimentos prácticos que refuerzan su comprensión de las leyes naturales.</p>
+      <button class="card4-btn">Ver más</button>
+    </div>
+  </div>
+</section>
+
+<script>
+  const revealElements4 = [...document.querySelectorAll('.info-section4 .info-image4, .info-section4 .card4')];
+
+  function showElementsOnScroll4() {
+    const windowHeight = window.innerHeight;
+    revealElements4.forEach(el => {
+      const elementTop = el.getBoundingClientRect().top;
+      const elementVisible = 150;
+      if (elementTop < windowHeight - elementVisible) {
+        el.classList.add('active');
+      } else {
+        el.classList.remove('active');
+      }
+    });
+  }
+
+  window.addEventListener('scroll', showElementsOnScroll4);
+  window.addEventListener('load', showElementsOnScroll4);
+</script>
+
+ <section class="section-cards55">
+        <div class="card55">
+            <img src="img/podcast2.png" alt="Robótica">
+            <h2>Robótica</h2>
+            <p>Es un sistema de aprendizaje interdisciplinario que usa a los robots como hilo conductor, gracias al cual se potencia el desarrollo de habilidades y competencias en el alumnado.</p>
+        </div>
+        <div class="card55">
+            <img src="img/labrobotica.png" alt="Chino Mandarín">
+            <h2>Frances</h2>
+            <p>Liceo Militar de Honduras.</p>
+        </div>
+        <div class="card55">
+            <img src="img/podcast.png" alt="Observatorio Astronómico">
+            <h2>Podcast</h2>
+            <p>Los estudiantes tienen la oportunidad única de observar los fenómenos del universo en tiempo real.</p>
+        </div>
+        <div class="card55">
+            <img src="img/" alt="Alto Nivel Matemático">
+            <h2>Alto Nivel Matemático</h2>
+            <p>Somos reconocidos por el alto nivel de nuestros alumnos en matemáticas.</p>
+        </div>
+    </section>
+    <script>
+  const revealCards55 = [...document.querySelectorAll('.section-cards55 .card55')];
+
+  function showCardsOnScroll() {
+    const windowHeight = window.innerHeight;
+    const revealPoint = 150;
+
+    revealCards55.forEach(card => {
+      const cardTop = card.getBoundingClientRect().top;
+
+      if (cardTop < windowHeight - revealPoint) {
+        card.classList.add('active');
+      } else {
+        card.classList.remove('active');
+      }
+    });
+  }
+
+  window.addEventListener('scroll', showCardsOnScroll);
+  window.addEventListener('load', showCardsOnScroll);
+</script>
+         <style>
+
+    .section-cards55 {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        padding: 40px;
+    }
+
+    .card55 {
+        background-color: #ffffff;
+        border-radius: 10px;
+        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+        width: 280px;
+        overflow: hidden;
+        transition: transform 0.3s ease;
+        text-align: center;
+        padding-bottom: 20px;
+    }
+    .card55 {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.6s ease;
+}
+
+.card55.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+    .card55:hover {
+        transform: translateY(-5px);
+    }
+
+    .card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    .card55 h2 {
+        margin: 15px 10px 5px;
+        font-size: 1.3rem;
+        color: #333;
+    }
+
+    .card55 p {
+        margin: 0 15px;
+        font-size: 0.95rem;
+        color: #555;
+        line-height: 1.4;
+    }
+    </style>
+    <section class="servicios">
+  <div class="servicios-container">
+    <h2>Nuestros Servicios</h2>
+    <div class="servicios-grid">
+      <div class="servicio-card">
+        <img src="img/academico.png" alt="Servicio Académico">
+        <h3>Excelencia Académica</h3>
+        <p>Programas educativos rigurosos con enfoque científico, moral y espiritual.</p>
+      </div>
+      <div class="servicio-card">
+        <img src="img/deporte.png" alt="Servicio Deportivo">
+        <h3>Formación Física</h3>
+        <p>Entrenamiento físico integral con disciplina militar y valores deportivos.</p>
+      </div>
+      <div class="servicio-card">
+        <img src="img/psicologia.png" alt="Servicio Psicológico">
+        <h3>Orientación Psicológica</h3>
+        <p>Apoyo emocional y psicológico para el desarrollo personal del estudiante.</p>
+      </div>
+      <div class="servicio-card">
+        <img src="img/tecnologia.png" alt="Servicio Tecnológico">
+        <h3>Innovación Tecnológica</h3>
+        <p>Laboratorios equipados con herramientas digitales y prácticas interactivas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<style>.servicios {
+  background: #f4f4f9;
+  padding: 80px 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.servicios-container {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+.servicios-container h2 {
+  font-size: 36px;
+  color: #003366;
+  margin-bottom: 40px;
+}
+
+.servicios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.servicio-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.servicio-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.servicio-card img {
+  width: 64px;
+  height: 64px;
+  margin-bottom: 20px;
+}
+
+.servicio-card h3 {
+  font-size: 22px;
+  color: #197856;
+  margin-bottom: 10px;
+}
+
+.servicio-card p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.5;
+}</style>
+ <audio autoplay loop>
+        <source src="img/Himno FUERZAS ARMADAS.mp3" type="audio/mpeg">
+    </audio>
+    
+</body>
+</html>

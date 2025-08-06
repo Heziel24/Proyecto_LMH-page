@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda Cool</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+
+    .store {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      position: relative;
+      width: 250px;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      background-color: #fff;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: filter 0.3s ease;
+    }
+
+    .card:hover img {
+      filter: brightness(70%);
+    }
+
+    .price {
+      padding: 10px;
+      text-align: center;
+      font-size: 1.2em;
+      color: #333;
+      font-weight: bold;
+      background-color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <h1>Bienvenido a la Tienda Cool</h1>
+  <div class="store">
+    <div class="card">
+      <img src="img/robotica.png" alt="Producto 1">
+      <div class="price">$25.99</div>
+    </div>
+    <div class="card">
+      <img src="img/jose.png" alt="Producto 2">
+      <div class="price">$39.50</div>
+    </div>
+    <div class="card">
+      <img src="img/jovanni.png" alt="Producto 3">
+      <div class="price">$19.99</div>
+    </div>
+    <div class="store">
+  <div class="card">
+    <img src="img/labrobotica.png" alt="Camiseta Escolar">
+    <div class="price">$12.99</div>
+  </div>
+  <div class="card">
+    <img src="img/burgos.png" alt="Pantalón Escolar">
+    <div class="price">$18.50</div>
+  </div>
+  <div class="card">
+    <img src="img/escolta.png" alt="Falda Escolar">
+    <div class="price">$16.75</div>
+  </div>
+  <div class="card">
+    <img src="img/elwin.png" alt="Suéter Escolar">
+    <div class="price">$22.00</div>
+  </div>
+  <div class="card">
+    <img src="https://via.placeholder.com/250x200?text=Mochila" alt="Mochila Escolar">
+    <div class="price">$27.99</div>
+  </div>
+  <div class="card">
+    <img src="https://via.placeholder.com/250x200?text=Zapatos" alt="Zapatos Escolares">
+    <div class="price">$34.50</div>
+  </div>
+  <div class="card">
+    <img src="https://via.placeholder.com/250x200?text=Calcetas" alt="Calcetas Escolares">
+    <div class="price">$4.99</div>
+  </div>
+  <div class="card">
+    <img src="https://via.placeholder.com/250x200?text=Cinturón" alt="Cinturón Escolar">
+    <div class="price">$7.25</div>
+  </div>
+</div>
+  </div>
+</body>
+</html>
